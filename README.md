@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-**Ajay Singh | B.Tech CSE (2022–2026)**  
+**Ajay Singh | B.Tech CSE**  
 🚀 Aspiring Software Engineer  
 💻 MERN Stack Developer | React Enthusiast  
 🧠 Strong in DSA, OOPS & Problem Solving  
